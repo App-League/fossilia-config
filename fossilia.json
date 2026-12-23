@@ -1,0 +1,18 @@
+{
+  "energy": {
+    "max": 18,
+    "recharge_minutes": 80,
+    "five_right_bonus": 2,
+    "dust_off_bonus": 3
+  },
+  "ads": {
+    "enabled": false,
+    "per_day": 1,
+    "energy_video_enabled": false,
+    "energy_video_reward": 6
+  },
+  "prices": {
+    "yearly_usd": 39.99,
+    "monthly_usd": 9.99
+  }
+}
